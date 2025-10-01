@@ -73,7 +73,7 @@ yesBtn.addEventListener("click", () => {
         nextBtn.style.color = "#fff";
         nextBtn.style.cursor = "pointer";
         nextBtn.addEventListener("click", () => {
-          window.location.href = "../web2/web2.html";
+          window.location.href = "web2/web2.html";
         });
         msgBox.appendChild(nextBtn);
       });
@@ -113,7 +113,7 @@ noBtn.addEventListener("click", () => {
       () => {
         // chờ 10s rồi chuyển web2
         setTimeout(() => {
-          window.location.href = "../web2/web2.html";
+          window.location.href = "web2/web2.html";
         }, 10000);
       }
     );
@@ -140,7 +140,7 @@ function addAgainEvents() {
         nextBtn.style.color = "#fff";
         nextBtn.style.cursor = "pointer";
         nextBtn.addEventListener("click", () => {
-          window.location.href = "../web2/web2.html";
+          window.location.href = "web2/web2.html";
         });
         msgBox.appendChild(nextBtn);
       }
@@ -159,7 +159,7 @@ function addAgainEvents() {
       ],
       () => {
         setTimeout(() => {
-          window.location.href = "../web2/web2.html";
+          window.location.href = "web2/web2.html";
         }, 10000);
       }
     );
